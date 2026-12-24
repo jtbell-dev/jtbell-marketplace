@@ -1,0 +1,14 @@
+{
+  "name": "jtbell-marketplace",
+  "owner": {
+    "name": "jtbell-dev"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "description": "A simple hello world skill.",
+      "version": "1.0.0",
+      "source": "./plugins/hello-world"
+    }
+  ]
+}
